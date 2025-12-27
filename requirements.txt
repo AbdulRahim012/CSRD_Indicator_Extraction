@@ -1,0 +1,9 @@
+openai
+pydantic
+PyMuPDF
+pdfplumber
+pandas
+tqdm
+python-dotenv
+numpy
+
