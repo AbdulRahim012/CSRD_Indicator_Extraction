@@ -2,8 +2,8 @@
 ## Technical Documentation
 
 **Version:** 1.0  
-**Date:** December 2024  
-**Author:** AA Impact Inc. Development Team
+**Date:** December 2025  
+**Author:** Abdul Rahim
 
 ---
 
